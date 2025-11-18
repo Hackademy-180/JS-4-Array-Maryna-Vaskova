@@ -70,7 +70,6 @@ console.log(prezziAlti);
 // ESERCIZIO 11 : Visualizzazione del Menù: Hai un array di voci di menù: menu = ["Antipasto", "Primo", "Secondo", "Dolce"]. Usa ... per stampare in console ogni voce di menù, preceduta dalla frase: "Voce disponibile: "
 
 let menu = ["Antipasto", "Primo", "Secondo", "Dolce"];
-menu.unshift("Voce disponibile: ");
-menu.forEach((piatto)=> console.log(piatto));
+menu.forEach((piatto)=> console.log(" Voce disponibile: " + piatto));
 
 
